@@ -1,0 +1,4 @@
+GTSRB/
+*.zip
+__pycache__/
+.venv/
