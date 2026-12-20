@@ -2,7 +2,7 @@
 
 A convolutional neural network in PyTorch that classifies German traffic signs into 43 classes (GTSRB dataset). Individual lab for the Deep Learning course (深度学习, Lab 1) at Beijing Institute of Technology, spring 2026.
 
-![Training curves](assets/training_curves.png)
+![Training curves](results/training_validation_curves.png)
 
 ## Results
 
@@ -46,7 +46,6 @@ Put the dataset at `GTSRB/GTSRB/Training/<class>/` and `GTSRB/GTSRB/Final_Test/I
 pip install -r requirements.txt
 python ImageClassification.py         # train 50 epochs, save model/best_model.pth, predict the test set
 python scripts/check_validation.py    # rebuild the validation split and re-check the saved model
-python scripts/make_charts.py         # redraw assets/training_curves.png
 ```
 
 Training took about 70 minutes on a 2-core CPU.
@@ -69,5 +68,4 @@ results/test_predictions.txt                    test predictions, re-run
 results/test_predictions_submitted_2026-04.txt  test predictions submitted in April 2026
 results/validation_check.json                   output of scripts/check_validation.py
 scripts/check_validation.py                     rebuilds the validation split and re-checks the model
-scripts/make_charts.py                          redraws the chart in this README
 ```
